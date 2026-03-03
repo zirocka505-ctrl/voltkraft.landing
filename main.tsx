@@ -1,0 +1,1 @@
+@tailwind base; @tailwind components; @tailwind utilities; :root { --primary: 160 84% 39%; --background: 0 0% 100%; --foreground: 222 47% 11%; --border: 214 32% 91%; } .dark { --background: 222 47% 11%; --foreground: 210 40% 98%; --border: 217 33% 17%; } body { font-family: 'Inter', sans-serif; background-color: hsl(var(--background)); color: hsl(var(--foreground)); }
